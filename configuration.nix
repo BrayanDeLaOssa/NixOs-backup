@@ -17,6 +17,7 @@
       ./modules/audio.nix               # Sonido con PipeWire
       ./modules/users.nix               # Usuarios y paquetes personales
       ./modules/programs.nix            # Programas y servicios del sistema
+
     ];
 
   # Este archivo queda como punto de entrada central.

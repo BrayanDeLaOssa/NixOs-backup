@@ -11,6 +11,8 @@
 
   # Permitir paquetes no libres (codecs, drivers propietarios, etc.)
   nixpkgs.config.allowUnfree = true;
+
+
   #steam uwu 
 programs.steam = {
   enable = true;
@@ -30,9 +32,9 @@ environment.shellAliases = {
   clean       = "clear";
   cdnix       = "cd /etc/nixos/modules";
 
-  # Edición de archivos (NixOS / Flake)
+  # Edición de archivos (NixOS)
   cconfignix  = "sudo nano /etc/nixos/configuration.nix";
-  edflake     = "sudo nano /etc/nixos/flake.nix";
+
   edboot      = "sudo nano /etc/nixos/modules/boot.nix";
   edhardware  = "sudo nano /etc/nixos/modules/hardware.nix";
   ednetwork   = "sudo nano /etc/nixos/modules/networking.nix";
@@ -42,7 +44,7 @@ environment.shellAliases = {
 
   # Visualización de archivos
   shownix      = "sudo cat /etc/nixos/configuration.nix";
-  showflake    = "sudo cat /etc/nixos/flake.nix";
+
   showboot     = "sudo cat /etc/nixos/modules/boot.nix";
   showhardware = "sudo cat /etc/nixos/modules/hardware.nix";
   shownetwork  = "sudo cat /etc/nixos/modules/networking.nix";
@@ -51,7 +53,7 @@ environment.shellAliases = {
   # Gestión del sistema NixOS
   nixgen      = "nixos-rebuild list-generations";
   nixrebuild  = "sudo nixos-rebuild switch --upgrade";
-  nixclean    = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations +5 && sudo nix-store --gc && sudo nixos-rebuild switch --flake /etc/nixos#finix";
+  nixclean    = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations +5 && sudo nix-store --gc";
 };
 
   # Habilitar servicio de impresion (CUPS)
