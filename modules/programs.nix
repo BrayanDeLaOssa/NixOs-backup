@@ -9,9 +9,6 @@
   # programs.steam.enable = true;   
   
 
-
-
-  
   # Permitir paquetes no libres (codecs, drivers propietarios, etc.)
   nixpkgs.config.allowUnfree = true;
   #steam uwu 
@@ -20,7 +17,6 @@ programs.steam = {
   remotePlay.openFirewall = true;
   dedicatedServer.openFirewall = true;
   };
-
 
 # bash configurations 
 programs.bash = {
